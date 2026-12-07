@@ -1,5 +1,5 @@
 ---
-title: "Chipmakers’ Process Node Upgrades and Upstream Supplier Learning"
+title: "Export Controls and Moving Up the Product Ladder"
 search: false
 toc: false
 format:
