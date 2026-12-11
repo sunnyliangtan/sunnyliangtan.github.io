@@ -8,7 +8,7 @@ about:
   links:
     - icon: file-earmark-pdf
       text: CV
-      href: "Sunny_Liang_Tan_CV_Public.pdf?v=f08970595f8d"
+      href: "Sunny_Liang_Tan_CV_Public.pdf?v=931138243665"
     - icon: twitter-x
       text: X
       href: https://x.com/LiangTan12
