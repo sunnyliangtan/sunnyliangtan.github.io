@@ -19,6 +19,18 @@ Industrial policy can reshape production well beyond the firms it directly suppo
 
 ## Working Papers
 
+::: {.research-paper #semiconductor}
+
+### Export Controls and Moving Up the Product Ladder {.paper-title .unnumbered .unlisted .no-anchor}
+
+::: {.paper-authors}
+Joint with Mervyn Ho.
+:::
+
+Can export controls push domestic suppliers toward more advanced products? We link firms first designated in 2018 to their existing suppliers using Chinese VAT transactions, then measure changes in those suppliers’ product sales. The object of quantification is the aggregate productivity contribution of supplier upgrading. Following Baqaee et al. (2025), the framework values a better product through the cost saving it delivers to buyers. The empirical pivot compares 36 exposed suppliers with 792 industry-matched suppliers. The full specification includes both supplier- and customer-industry effects and thirteen baseline tax controls. The estimated relative changes are −0.0027 PCI units in average product complexity (*p* = 0.336) and +4.98 percentage points in material high-complexity-product presence (*p* = 0.023). The presence result points to a response at the product-presence margin, while the average-complexity change is not statistically distinguishable from zero. This pivot establishes the supplier links and sales measures for the next round of six-year VAT data, which will trace adjustment before and after designation and support the measurement needed for quantification.
+
+:::
+
 ::: {.research-paper #exchange-rate}
 
 ### [Exchange-Rate Movements and U.S. Corporations](exchange-rate-paper.pdf) {.paper-title .unnumbered .unlisted}
@@ -32,18 +44,6 @@ This paper revisits the exchange-rate exposure puzzle: why prior research finds 
 :::
 
 ## Work in Progress {.no-anchor}
-
-::: {.research-paper #semiconductor}
-
-### Export Controls and Moving Up the Product Ladder {.paper-title .unnumbered .unlisted .no-anchor}
-
-::: {.paper-authors}
-Joint with Mervyn Ho.
-:::
-
-Can export controls push domestic suppliers toward more advanced products? We link firms first designated in 2018 to their existing suppliers using Chinese VAT transactions, then measure changes in those suppliers’ product sales. The object of quantification is the aggregate productivity contribution of supplier upgrading. Following Baqaee et al. (2025), the framework values a better product through the cost saving it delivers to buyers. The empirical pivot compares 36 exposed suppliers with 792 industry-matched suppliers. The full specification includes both supplier- and customer-industry effects and thirteen baseline tax controls. The estimated relative changes are −0.0027 PCI units in average product complexity (*p* = 0.336) and +4.98 percentage points in material high-complexity-product presence (*p* = 0.023). The presence result points to a response at the product-presence margin, while the average-complexity change is not statistically distinguishable from zero. This pivot establishes the supplier links and sales measures for the next round of six-year VAT data, which will trace adjustment before and after designation and support the measurement needed for quantification.
-
-:::
 
 ::: {.research-paper #ev-battery}
 
