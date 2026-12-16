@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - Sunny_Liang_Tan_CV_Public.pdf
+    - research/exchange-rate-paper.pdf
+    - research/export-controls-supplier-upgrading.pdf
 
 website:
   title: "Liang (Sunny) Tan"

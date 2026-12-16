@@ -21,7 +21,7 @@ Industrial policy can reshape production well beyond the firms it directly suppo
 
 ::: {.research-paper #semiconductor}
 
-### Export Controls and Moving Up the Product Ladder {.paper-title .unnumbered .unlisted .no-anchor}
+### [Export Controls and Moving Up the Product Ladder](export-controls-supplier-upgrading.pdf) {.paper-title .unnumbered .unlisted .no-anchor}
 
 ::: {.paper-authors}
 Joint with Mervyn Ho.
